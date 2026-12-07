@@ -23,14 +23,6 @@
     "source": "https://gzcms.hkust-gz.edu.cn/itdobs/preview/cms/prod/constancehwt/20241018/104932/%E9%83%91%E5%BF%83%E6%B9%96.jpg",
     "retrieved": "2026-09-14"
   },
-  "research/unit-reconstruction.webp": {
-    "subject": "UniT, Figure 8",
-    "source": "https://sc2i-hkustgz.github.io/UniT/assets/results/fig8_qualitative.png",
-    "paper": "https://arxiv.org/abs/2605.21131",
-    "credit": "The respective paper authors",
-    "retrieved": "2026-09-16",
-    "usage": "Full scientific figure or author demonstration still. Preserve labels and aspect ratio; rights remain with the respective authors and publishers."
-  },
   "research/rayd3d-ray-prior.webp": {
     "subject": "RayD3D, Figure 1",
     "source": "https://arxiv.org/html/2603.07493v1/new_key_idea_5_cmyk.png",
@@ -111,22 +103,6 @@
     "retrieved": "2026-09-16",
     "usage": "Full scientific figure or author demonstration still. Preserve labels and aspect ratio; rights remain with the respective authors and publishers."
   },
-  "research/unit-hkust-intr.jpg": {
-    "subject": "UniT reconstruction example, HKUST(GZ) INTR",
-    "source": "https://sc2i-hkustgz.github.io/UniT/assets/demos/hkust_intr/reconstructed.h264.mp4",
-    "paper": "https://arxiv.org/abs/2605.21131",
-    "credit": "The respective paper authors",
-    "retrieved": "2026-09-18",
-    "usage": "Frame from the authors’ demonstration video. Preserve aspect ratio; rights remain with the respective authors."
-  },
-  "projects/unit.jpg": {
-    "subject": "UniT reconstruction example, HKUST(GZ) INTR",
-    "source": "https://sc2i-hkustgz.github.io/UniT/assets/demos/hkust_intr/reconstructed.h264.mp4",
-    "paper": "https://arxiv.org/abs/2605.21131",
-    "credit": "The respective paper authors",
-    "retrieved": "2026-09-18",
-    "usage": "Frame from the authors’ demonstration video. Preserve aspect ratio; rights remain with the respective authors."
-  },
   "projects/praxisworld-teaser.webp": {
     "subject": "PraxisWorld, Figure 1",
     "source": "https://sc2i-hkustgz.github.io/PraxisWorld/assets/figures/fig1_teaser.png",
@@ -134,14 +110,6 @@
     "credit": "The respective paper authors",
     "retrieved": "2026-09-18",
     "usage": "Full scientific figure. Preserve labels and aspect ratio; rights remain with the respective authors."
-  },
-  "research/unit-hkust-redbird.jpg": {
-    "subject": "UniT reconstruction example, HKUST(GZ) Red Bird",
-    "source": "https://sc2i-hkustgz.github.io/UniT/assets/demos/hkust_redbird/reconstructed.h264.mp4",
-    "paper": "https://arxiv.org/abs/2605.21131",
-    "credit": "The respective paper authors",
-    "retrieved": "2026-09-18",
-    "usage": "Frame from the authors’ demonstration video. Preserve aspect ratio; rights remain with the respective authors."
   },
   "projects/transmeme-cover.png": {
     "subject": "TransMeme multi-agent framework overview",
