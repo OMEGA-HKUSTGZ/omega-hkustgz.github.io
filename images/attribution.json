@@ -489,5 +489,23 @@
     "credit": "The respective paper authors",
     "retrieved": "2026-12-09",
     "usage": "Full scientific figure or author demonstration still. Preserve labels and aspect ratio; rights remain with the respective authors and publishers."
+  },
+  "projects/unit-photo-to-pointcloud.webp": {
+    "subject": "UniT: campus photo beside its point-cloud reconstruction",
+    "source": "Composed by the lab from the UniT project page (OMEGA-HKUSTGZ/unit-page): a frame of examples/hkust_redbird.mp4 and a render of the same scene's point cloud in the page's viewer",
+    "project": "https://omega-hkustgz.github.io/projects/unit/",
+    "paper": "https://arxiv.org/abs/2605.21131",
+    "credit": "The UniT authors",
+    "retrieved": "2026-12-09",
+    "usage": "1280×800 WebP: campus photo on the left, UniT reconstruction on the right; shown with object-fit contain, uncropped."
+  },
+  "projects/lightvln-hil.webp": {
+    "subject": "LightVLN hardware-in-the-loop setup",
+    "source": "Frame of the hardware-in-the-loop video assets/media/hil.mp4 on the LightVLN project page, cropped to 16:10",
+    "project": "https://omega-hkustgz.github.io/projects/lightvln/",
+    "paper": "https://arxiv.org/abs/2610.05024",
+    "credit": "Yiming Zhao and the LightVLN authors",
+    "retrieved": "2026-12-09",
+    "usage": "1600×1000 WebP: Jetson Orin NX on the drone and a laptop running the simulated campus; HIL with virtual UAV motion, no real-flight claim."
   }
 }
